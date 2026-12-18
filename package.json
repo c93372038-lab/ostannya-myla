@@ -1,0 +1,21 @@
+{
+  "name": "courier-3d-hub",
+  "version": "1.0.0",
+  "description": "Гід кур'єра Bolt Food і Glovo з 3D-фоном",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.cjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "simple-icons": "^16.41.0"
+  },
+  "type": "module"
+}

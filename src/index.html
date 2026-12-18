@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Остання миля — гід кур'єра Bolt Food і Glovo</title>
+  <meta name="description" content="Незалежний гід про роботу кур'єром у Bolt Food та Glovo: як влаштовані виплати, що потрібно для старту, калькулятор чистого доходу." />
+  <meta name="theme-color" content="#0b0c0e" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="uk_UA" />
+  <meta property="og:title" content="Остання миля — 3D-гід кур'єра Bolt Food і Glovo" />
+  <meta property="og:description" content="Чесно про роботу кур'єром у Bolt Food та Glovo: виплати, старт, калькулятор чистого доходу та 3D-силует кур'єра при скролі." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Остання миля — 3D-гід кур'єра Bolt Food і Glovo" />
+  <meta name="twitter:description" content="Порівняння Bolt Food і Glovo, логотипи партнерів та калькулятор чистого доходу." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%2334D186'/%3E%3C/svg%3E" />
+  <!--HEAD_ASSETS-->
+</head>
+<body>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <div id="progress" aria-hidden="true"></div>
+
+  <header class="top">
+    <a href="#hero" class="mark" aria-label="На початок">
+      <span class="mark-dot"></span>Остання&nbsp;миля
+    </a>
+    <nav id="nav-links" class="nav">
+      <a href="#how">Як це працює</a>
+      <a href="#bolt">Bolt Food</a>
+      <a href="#glovo">Glovo</a>
+      <a href="#compare">Порівняння</a>
+      <a href="#calc-section">Калькулятор</a>
+      <a href="#faq">Питання</a>
+    </nav>
+    <div class="now" aria-live="polite"><span class="now-dot"></span><span id="brand-now">Bolt Food</span></div>
+    <button id="share-btn" class="share-btn" type="button" aria-label="Поділитися сайтом" title="Поділитися посиланням">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+      <span>Поділитися</span>
+    </button>
+    <button id="menu-btn" class="menu-btn" aria-label="Меню" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="sec hero side-left" data-scene data-x="0.6" data-brand="bolt">
+      <div class="col">
+        <p class="eyebrow">Незалежний гід · Україна</p>
+        <h1>Ти&nbsp;—<br />остання<br /><span class="acc">миля.</span></h1>
+        <p class="lead">Чесно про роботу кур'єром у Bolt Food та Glovo: як рахуються виплати, що потрібно для старту і скільки лишається після пального, податків і ЄСВ.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="#calc-section">Порахувати свій дохід</a>
+          <a class="btn btn-ghost" href="#compare">Порівняти платформи</a>
+        </div>
+        <div class="logos" aria-label="Платформи">
+          <span class="logo logo-bolt" title="Bolt Food">
+            <svg viewBox="0 0 150 40" role="img" aria-label="Bolt Food"><text x="0" y="31" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="34" letter-spacing="-1" fill="#34D186">Bolt</text><text x="84" y="31" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="22" fill="currentColor">Food</text></svg>
+          </span>
+          <span class="logo-sep"></span>
+          <span class="logo logo-glovo" title="Glovo">
+            <svg viewBox="0 0 120 40" role="img" aria-label="Glovo"><g transform="translate(0 6) scale(1.2)"><path fill="#FFC244" d="{{GLOVO_PATH}}"/></g><text x="36" y="30" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="27" letter-spacing="-0.5" fill="#FFC244">glovo</text></svg>
+          </span>
+        </div>
+      </div>
+      <a href="#how" class="scroll-hint">Гортай — кур'єр повертається <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <!-- HOW -->
+    <section id="how" class="sec side-right" data-scene data-x="-0.6" data-brand="bolt">
+      <div class="col">
+        <p class="eyebrow"><span class="num">01</span> Як це працює</p>
+        <h2>Чотири кроки одного замовлення</h2>
+        <ol class="steps">
+          <li class="reveal"><b>Виходиш онлайн.</b> У застосунку кур'єра — <em>Bolt Courier</em> або <em>Glovo Rider</em>. Це окремі програми, не ті, з яких замовляють клієнти.</li>
+          <li class="reveal"><b>Приймаєш пропозицію.</b> Бачиш заклад, адресу і суму. У Bolt Food дохід за замовлення показують ще до прийняття.</li>
+          <li class="reveal"><b>Забираєш у закладу.</b> Ресторан, супермаркет чи аптека. Гаряче — в термосумку, напої та супи — у окремі відділення.</li>
+          <li class="reveal"><b>Доставляєш.</b> Оплата за замовлення нараховується в застосунку, чайові — додатково.</li>
+        </ol>
+        <div class="partners reveal">
+          <span class="partners-label">Приклади мереж із доставкою</span>
+          <span class="pl" title="McDonald's"><svg viewBox="0 0 24 24" aria-label="McDonald's"><path fill="#FFC72C" d="{{MCD_PATH}}"/></svg></span>
+          <span class="pl" title="KFC"><svg viewBox="0 0 24 24" aria-label="KFC"><path fill="#F40027" d="{{KFC_PATH}}"/></svg></span>
+          <span class="pl" title="Burger King"><svg viewBox="0 0 24 24" aria-label="Burger King"><path fill="#FF8732" d="{{BK_PATH}}"/></svg></span>
+          <span class="pl" title="Starbucks"><svg viewBox="0 0 24 24" aria-label="Starbucks"><path fill="#00704A" d="{{SBX_PATH}}"/></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOLT -->
+    <section id="bolt" class="sec side-left" data-scene data-x="0.6" data-brand="bolt">
+      <div class="col">
+        <p class="eyebrow"><span class="num">02</span> Bolt Food</p>
+        <h2>Без змін і мінімальних годин</h2>
+        <p class="body">Виходиш на лінію, коли зручно: на повний день чи на кілька годин на тиждень. Дохід за кожне замовлення видно до того, як ти його приймеш.</p>
+        <dl class="facts">
+          <div class="reveal"><dt>З чого складається оплата</dt><dd>Гарантована базова сума + доплати за відстань і час + бонуси в години пік.</dd></div>
+          <div class="reveal"><dt>Чайові</dt><dd>Надходять напряму кур'єру і видно одразу після доставки.</dd></div>
+          <div class="reveal"><dt>Виплати</dt><dd>Щотижня.</dd></div>
+          <div class="reveal"><dt>Мінімальні вимоги</dt><dd>Від 18 років, знання державної мови; решта залежить від країни та міста.</dd></div>
+        </dl>
+        <p class="note">Bolt рекламує «до 450 грн на годину». Це верхня межа в найкращі години, а не середній заробіток.</p>
+        <a class="link" href="https://bolt.eu/uk-ua/food/courier/" target="_blank" rel="noopener">Офіційна сторінка для кур'єрів Bolt Food ↗</a>
+      </div>
+    </section>
+
+    <!-- GLOVO -->
+    <section id="glovo" class="sec side-right" data-scene data-x="-0.6" data-brand="glovo">
+      <div class="col">
+        <p class="eyebrow"><span class="num">03</span> Glovo</p>
+        <h2>Свій розклад і програма рівнів</h2>
+        <p class="body">Реєстрація — на rider.glovoapp.com, далі робота через застосунок <em>Glovo Rider</em>. Розклад доставок визначаєш сам, виплати — щотижня.</p>
+        <dl class="facts">
+          <div class="reveal"><dt>Glovo+</dt><dd>Одна доставка = один бал. Рівні від Бронзового до Діамантового, цикл триває 3 місяці.</dd></div>
+          <div class="reveal"><dt>Рюкзак</dt><dd>Можна свій, якщо відповідає нормам харчової гігієни. Старий рюкзак Glovo можна обміняти на новий в офісі.</dd></div>
+          <div class="reveal"><dt>Документи</dt><dd>Список обов'язкових документів надсилають на пошту після заявки.</dd></div>
+          <div class="reveal"><dt>Навчання</dt><dd>G-Learning — доступ до онлайн-курсів на зовнішніх платформах.</dd></div>
+        </dl>
+        <a class="link" href="https://ua.rider.glovoapp.com/" target="_blank" rel="noopener">Офіційна реєстрація кур'єрів Glovo ↗</a>
+      </div>
+    </section>
+
+    <!-- COMPARE -->
+    <section id="compare" class="sec side-left" data-scene data-x="0.62" data-brand="bolt">
+      <div class="col col-wide">
+        <p class="eyebrow"><span class="num">04</span> Порівняння</p>
+        <h2>Bolt Food vs Glovo</h2>
+        <div class="table-wrap reveal">
+          <table class="cmp">
+            <thead>
+              <tr><th scope="col"></th><th scope="col" class="th-bolt">Bolt Food</th><th scope="col" class="th-glovo">Glovo</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Застосунок</th><td>Bolt Courier</td><td>Glovo Rider</td></tr>
+              <tr><th scope="row">Реєстрація</th><td>bolt.eu → «Стати кур'єром»</td><td>rider.glovoapp.com</td></tr>
+              <tr><th scope="row">Графік</th><td>Без змін і мінімальних годин</td><td>Розклад визначаєш сам</td></tr>
+              <tr><th scope="row">Виплати</th><td>Щотижня</td><td>Щотижня</td></tr>
+              <tr><th scope="row">Додатково</th><td>Бонуси в години пік</td><td>Бали та винагороди Glovo+</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Багато кур'єрів тримають обидва застосунки й вмикають той, де зараз більше замовлень. Перед цим перевір умови обох платформ — вони можуть змінюватися.</p>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section id="calc-section" class="sec side-right" data-scene data-x="-0.62" data-brand="glovo">
+      <div class="col col-wide">
+        <p class="eyebrow"><span class="num">05</span> Калькулятор</p>
+        <h2>Скільки лишиться в кишені</h2>
+        <p class="body">Підстав свої цифри із застосунку. Значення за замовчуванням — лише приклад, а не тарифи платформ.</p>
+        <form id="calc" class="calc" novalidate>
+          <label><span>Замовлень за годину</span><input name="orders" type="number" inputmode="decimal" min="0" step="0.1" value="2" /></label>
+          <label><span>Середня оплата за замовлення, ₴</span><input name="pay" type="number" inputmode="decimal" min="0" step="1" value="110" /></label>
+          <label><span>Чайові, % від оплати</span><input name="tips" type="number" inputmode="decimal" min="0" step="1" value="5" /></label>
+          <label><span>Годин на день</span><input name="hours" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="6" /></label>
+          <label><span>Днів на тиждень</span><input name="days" type="number" inputmode="decimal" min="0" max="7" step="1" value="5" /></label>
+          <label><span>Витрати на день, ₴ <small>(пальне, зарядка, зв'язок, ремонт)</small></span><input name="exp" type="number" inputmode="decimal" min="0" step="10" value="120" /></label>
+          <label><span>Єдиний податок, %</span><input name="tax" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="5" /></label>
+          <label><span>ЄСВ, ₴ на місяць</span><input name="esv" type="number" inputmode="decimal" min="0" step="1" value="1902" /></label>
+        </form>
+
+        <div class="result" aria-live="polite">
+          <div class="r-main">
+            <span>Чисто за місяць</span>
+            <strong id="r-net">0 ₴</strong>
+            <em id="r-hour">—</em>
+          </div>
+          <div class="r-bar" aria-hidden="true">
+            <i id="b-net" class="seg seg-net"></i><i id="b-exp" class="seg seg-exp"></i><i id="b-tax" class="seg seg-tax"></i>
+          </div>
+          <ul class="r-list">
+            <li><span class="dot dot-in"></span>Нараховано з чайовими <b id="r-income">0 ₴</b></li>
+            <li><span class="dot dot-exp"></span>Витрати <b id="r-exp">0 ₴</b></li>
+            <li><span class="dot dot-tax"></span>Податок + ЄСВ <b id="r-tax">0 ₴</b></li>
+          </ul>
+          <p id="r-warn" class="warn" hidden>Витрати й податки перевищують дохід — за таких умов робота в мінус.</p>
+        </div>
+        <p class="note">Місяць = днів на тиждень × 52 / 12. 5% і ЄСВ 1902 ₴ — типові значення для ФОП 3 групи у 2026 році; перевір актуальні ставки для себе.</p>
+      </div>
+    </section>
+
+    <!-- START -->
+    <section id="start" class="sec side-left" data-scene data-x="0.6" data-brand="bolt">
+      <div class="col">
+        <p class="eyebrow"><span class="num">06</span> Перед першою зміною</p>
+        <h2>Що мати з собою</h2>
+        <ul class="check">
+          <li class="reveal">Смартфон з мобільним інтернетом і павербанк — навігація з'їдає батарею за кілька годин.</li>
+          <li class="reveal">Тримач для телефону на кермо, щоб не дивитися в руку на ходу.</li>
+          <li class="reveal">Термосумка, яку легко мити: чистити варто щодня.</li>
+          <li class="reveal">Дощовик і рукавиці — у негоду замовлень зазвичай більше.</li>
+          <li class="reveal">Шолом і світловідбивні елементи, якщо їздиш на скутері чи велосипеді.</li>
+          <li class="reveal">Оформлений статус для отримання виплат — уточни вимоги у платформи під час реєстрації.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="sec side-right" data-scene data-x="-0.6" data-brand="glovo">
+      <div class="col">
+        <p class="eyebrow"><span class="num">07</span> Питання</p>
+        <h2>Часті запитання</h2>
+        <div class="faq">
+          <details class="reveal">
+            <summary>Чи можна працювати одночасно в Bolt Food і Glovo?</summary>
+            <p>Обидві платформи працюють з незалежними партнерами, тож багато кур'єрів використовують обидва застосунки. Головне — не брати одночасно більше замовлень, ніж реально довезти вчасно.</p>
+          </details>
+          <details class="reveal">
+            <summary>Скільки часу займає реєстрація?</summary>
+            <p>Bolt пише, що почати можна вже за кілька днів після заявки. У Glovo після заявки на rider.glovoapp.com надсилають список документів на пошту.</p>
+          </details>
+          <details class="reveal">
+            <summary>Чи потрібен свій транспорт?</summary>
+            <p>Так, транспорт свій. Доступні варіанти залежать від міста — перевір у застосунку під час реєстрації.</p>
+          </details>
+          <details class="reveal">
+            <summary>Чому калькулятор не показує тарифи платформ?</summary>
+            <p>Тарифи змінюються залежно від міста, відстані, часу і бонусів. Чесніше рахувати від твоїх реальних цифр із застосунку, ніж від вигаданих середніх.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Незалежний інформаційний проєкт. Не пов'язаний з Bolt Technology OÜ чи Glovoapp23. Торгові марки та логотипи належать їхнім власникам.</p>
+    <p>© <span id="year"></span> Остання миля</p>
+  </footer>
+
+  <!--BODY_ASSETS-->
+</body>
+</html>
